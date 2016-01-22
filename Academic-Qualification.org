@@ -1,0 +1,22 @@
+**** Exams
+| Exam Title              | Concentration/Major  | Institute                                    |      | Result      | Year |
+|-------------------------+----------------------+----------------------------------------------+------+-------------+------|
+| BSC in Computer Science | Computer Engineering | American International University Bangladesh | AIUB | CGPA:3.59/4 | 2006 |
+| HSC                     | Science              | Rajshahi Cadet College                       | RCC  | Marks : 790 | 2000 |
+|-------------------------+----------------------+----------------------------------------------+------+-------------+------|
+#+BEGIN_HTML
+<br/>
+#+END_HTML
+**** Academic Achievements 
+***** ACM ICPC 2004 Regional Contest 
+****** Team name: AIUB Fractal 
+****** Hosted by North South University, Bangladesh
+****** Position: 19th
+***** AIPC 2004 inter university programming contest 
+****** Team name: AIUB Fractal
+****** Hosted by American International University, Bangladesh
+****** Position: 14th
+***** NCPC 2003 nation programming contest 
+****** Team name: AIUB Fractal
+****** Hosted by Southeast University, Bangladesh
+****** Position: 16h 
