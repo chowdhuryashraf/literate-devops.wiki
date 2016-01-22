@@ -2,4 +2,5 @@
 [[https://github.com/chowdhuryashraf/literate-devops/blob/master/job/pic/forcv101.jpg]]
 
 * Career Objective
-** Writing functional apps with proven design patterns and old wisdom. 
+** Writing functional apps with proven design patterns and old wisdom.
+** Universal responsive font-end Apps design once deploy anywhere. :UI:UX:WEB:DESKTOP:IOS:ANDROID:RASHBARRYPI: 
