@@ -24,9 +24,7 @@ wkhtmltopdf cv.html output/ash_funtasticlabs.pdf
 | Home   | H# 192, R# 5 , Mirpur DOHS , Dhanka |
 | Mobile | +88 0 1758538302                    |
 | E-mail | chowdhury.k.ashraf@gmail.com        |
-* Career Objective
-** Writing functional apps with proven design patterns and old wisdom. 
-** Universal responsive font-end Apps design once deploy anywhere. :UI:UX:WEB:DESKTOP:IOS:ANDROID:RASHBARRYPI:
+
 * Responsibilities & Qualifications 
 ** Full stack Application Development for Real-time Systems. 
 | Position                 | Company                     |       | Department           | From         | To           | Years |
