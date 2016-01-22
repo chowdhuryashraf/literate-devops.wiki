@@ -1,9 +1,5 @@
 #+ATTR_HTML: :alt pic/forcv101 image :title ASHIK :align right :style \"width:150px;height:150px;\"
 [[https://github.com/chowdhuryashraf/literate-devops/blob/master/job/pic/forcv101.jpg]]
 
-
-| Home   | H# 192, R# 5 , Mirpur DOHS , Dhanka |
-| Mobile | +88 0 1758538302                    |
-| E-mail | chowdhury.k.ashraf@gmail.com        |
 * Career Objective
 ** Writing functional apps with proven design patterns and old wisdom. 
