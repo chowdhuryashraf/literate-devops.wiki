@@ -21,19 +21,6 @@ wkhtmltopdf cv.html output/ash_funtasticlabs.pdf
 #+LANGUAGE: en
 #+SELECT_TAGS: export
 
-# * Address
-#+ATTR_HTML: :alt pic/forcv101 image :title ASHIK :align right :style \"width:150px;height:150px;\"
-[[https://github.com/chowdhuryashraf/literate-devops/blob/master/job/pic/forcv101.jpg]]
-# #+BEGIN_HTML 
-# <div id="outline-container-sec-1" class="outline-2">
-# <h2 id="sec-1"><span class="section-number-2"></span><center> Choudhury Ashraf ( ASHIK )</center></h2>
-# <div class="outline-text-2" id="text-1">
-
-# <div class="figure">
-# <p><img src="./pic/forcv101.jpg" alt="pic/forcv101 image" title="ASHIK" align="right" style="\&quot;width:150px;height:150px;\&quot;" />
-# </p>
-# </div>
-# #+END_HTML
 | Home   | H# 192, R# 5 , Mirpur DOHS , Dhanka |
 | Mobile | +88 0 1758538302                    |
 | E-mail | chowdhury.k.ashraf@gmail.com        |
