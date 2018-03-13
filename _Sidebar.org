@@ -1,6 +1,0 @@
-#+ATTR_HTML: :alt pic/forcv101 image :title ASHIK :align right :style \"width:150px;height:150px;\"
-[[https://github.com/chowdhuryashraf/literate-devops/blob/master/job/pic/forcv101.jpg]]
-
-* Career Objective
-** Writing functional apps with proven design patterns and old wisdom.
-** Universal responsive font-end Apps design once deploy anywhere. :UI:UX:WEB:DESKTOP:IOS:ANDROID:RASHBARRYPI: 
